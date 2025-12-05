@@ -1,0 +1,34 @@
+.trekking-intro p {
+  max-width: 800px;
+  margin: 0 auto;
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.trek-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.trek-card h3 {
+  color: #003893;
+  margin-bottom: 1rem;
+}
+
+.trek-card p {
+  margin-bottom: 0.5rem;
+}
+
+.tips-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.tip h3 {
+  color: #DC143C;
+  margin-bottom: 1rem;
+}

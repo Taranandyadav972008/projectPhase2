@@ -1,0 +1,35 @@
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 3rem;
+}
+
+.contact-info h2 {
+  color: #003893;
+  margin-bottom: 2rem;
+}
+
+.contact-details {
+  margin-top: 1.5rem;
+}
+
+.contact-item {
+  margin-bottom: 2rem;
+}
+
+.contact-item h3 {
+  color: #003893;
+  margin-bottom: 0.5rem;
+  font-size: 1.2rem;
+}
+
+.contact-form h2 {
+  color: #003893;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .contact-grid {
+    gap: 2rem;
+  }
+}

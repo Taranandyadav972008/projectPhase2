@@ -1,0 +1,36 @@
+.culture-intro p {
+  max-width: 800px;
+  margin: 0 auto;
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.aspects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.aspect h3 {
+  color: #DC143C;
+  margin-bottom: 1rem;
+}
+
+.festival-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.festival-card h3 {
+  color: #003893;
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 768px) {
+  .festival-cards {
+    grid-template-columns: 1fr;
+  }
+}
